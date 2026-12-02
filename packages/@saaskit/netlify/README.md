@@ -12,7 +12,7 @@ keywords:
   - netlify
   - hosting
 downloads:
-  monthly: 23
+  monthly: 25
 published: "2021-11-07T08:56:31.873Z"
 updated: "2021-11-07T09:05:29.346Z"
 ---

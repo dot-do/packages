@@ -11,7 +11,7 @@ keywords:
   - oauth
   - primitives
 downloads:
-  monthly: 862
+  monthly: 853
 published: "2023-07-11T20:24:24.176Z"
 updated: "2026-05-26T14:46:35.913Z"
 ---
