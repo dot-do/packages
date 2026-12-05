@@ -13,7 +13,7 @@ keywords:
   - llms.txt
   - attestation
 downloads:
-  monthly: 77
+  monthly: 79
 published: "2026-07-19T11:08:21.091Z"
 updated: "2026-07-19T11:08:21.462Z"
 ---
