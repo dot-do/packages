@@ -13,7 +13,7 @@ keywords:
   - mcp
   - cli
 downloads:
-  monthly: 739
+  monthly: 823
 published: "2026-03-31T14:29:41.522Z"
 updated: "2026-12-03T21:45:51.704Z"
 ---
