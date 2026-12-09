@@ -12,7 +12,7 @@ keywords:
   - permutations
   - array
 downloads:
-  monthly: 42
+  monthly: 45
 published: "2023-11-03T19:30:21.864Z"
 updated: "2023-11-03T22:15:30.207Z"
 ---
