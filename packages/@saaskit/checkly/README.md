@@ -12,7 +12,7 @@ keywords:
   - checkly
   - monitoring
 downloads:
-  monthly: 52
+  monthly: 53
 published: "2021-11-07T08:56:25.001Z"
 updated: "2021-11-07T09:05:21.609Z"
 ---

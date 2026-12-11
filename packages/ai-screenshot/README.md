@@ -14,7 +14,7 @@ keywords:
   - components
   - image
 downloads:
-  monthly: 50
+  monthly: 52
 published: "2025-05-06T13:54:12.805Z"
 updated: "2025-05-06T13:54:13.153Z"
 ---
