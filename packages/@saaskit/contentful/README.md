@@ -12,7 +12,7 @@ keywords:
   - contentful
   - cms
 downloads:
-  monthly: 53
+  monthly: 55
 published: "2021-11-07T08:56:25.734Z"
 updated: "2021-11-07T09:05:21.997Z"
 ---
