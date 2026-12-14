@@ -16,7 +16,7 @@ keywords:
   - icetype
   - cdc
 downloads:
-  monthly: 25
+  monthly: 28
 published: "2026-01-23T17:20:52.120Z"
 updated: "2026-01-23T17:20:52.466Z"
 ---
