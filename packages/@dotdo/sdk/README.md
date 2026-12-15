@@ -13,7 +13,7 @@ keywords:
   - typescript
   - api
 downloads:
-  monthly: 31
+  monthly: 34
 published: "2026-01-26T16:01:54.397Z"
 updated: "2026-01-26T16:01:54.743Z"
 ---

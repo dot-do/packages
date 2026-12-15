@@ -12,7 +12,7 @@ keywords:
   - headlessly
   - cms
 downloads:
-  monthly: 44
+  monthly: 52
 published: "2021-11-07T08:56:29.047Z"
 updated: "2021-11-07T09:05:25.809Z"
 ---
