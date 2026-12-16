@@ -12,7 +12,7 @@ keywords:
   - sdk
   - typescript
 downloads:
-  monthly: 78
+  monthly: 75
 published: "2025-04-14T08:17:46.827Z"
 updated: "2025-04-14T08:17:47.081Z"
 ---

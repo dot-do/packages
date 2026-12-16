@@ -13,7 +13,7 @@ keywords:
   - mongo.do
   - cloudflare
 downloads:
-  monthly: 23
+  monthly: 24
 published: "2026-01-05T13:00:09.342Z"
 updated: "2026-01-05T13:00:09.485Z"
 ---

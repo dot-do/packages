@@ -12,7 +12,7 @@ keywords:
   - render
   - ssr
 downloads:
-  monthly: 32
+  monthly: 38
 published: "2026-09-09T11:38:04.541Z"
 updated: "2026-09-09T11:38:04.807Z"
 ---
