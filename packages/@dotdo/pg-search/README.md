@@ -14,7 +14,7 @@ keywords:
   - durable-objects
   - cloudflare-workers
 downloads:
-  monthly: 61
+  monthly: 64
 published: "2026-01-22T15:59:07.498Z"
 updated: "2026-01-24T15:49:29.880Z"
 ---
