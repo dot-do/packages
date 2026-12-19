@@ -15,7 +15,7 @@ keywords:
   - plugin
   - compile
 downloads:
-  monthly: 29
+  monthly: 31
 published: "2025-12-20T13:49:23.743Z"
 updated: "2025-12-20T13:49:24.027Z"
 ---

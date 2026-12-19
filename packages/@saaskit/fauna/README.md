@@ -12,7 +12,7 @@ keywords:
   - fauna
   - data
 downloads:
-  monthly: 53
+  monthly: 56
 published: "2021-11-07T08:56:27.579Z"
 updated: "2021-11-07T09:05:24.511Z"
 ---

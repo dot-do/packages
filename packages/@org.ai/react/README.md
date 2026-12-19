@@ -1,6 +1,6 @@
 ---
 name: "@org.ai/react"
-version: 0.1.0
+version: 0.1.1
 description: React SDK for id.org.ai — Agent-First Identity
 license: MIT
 repository: "https://github.com/dot-org-ai/id.org.ai"
@@ -15,9 +15,9 @@ keywords:
   - id.org.ai
   - headlessly
 downloads:
-  monthly: 37
+  monthly: 41
 published: "2026-03-26T18:25:24.531Z"
-updated: "2026-03-26T18:25:24.718Z"
+updated: "2026-12-18T16:05:52.515Z"
 ---
 
 # @org.ai/react

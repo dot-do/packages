@@ -14,7 +14,7 @@ keywords:
   - workers
   - durable-objects
 downloads:
-  monthly: 51
+  monthly: 55
 published: "2026-01-20T11:28:57.666Z"
 updated: "2026-01-23T17:21:12.626Z"
 ---
