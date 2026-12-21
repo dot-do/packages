@@ -13,7 +13,7 @@ keywords:
   - dotdo
   - key-management
 downloads:
-  monthly: 43
+  monthly: 42
 published: "2026-01-25T11:31:14.561Z"
 updated: "2026-01-25T11:31:14.825Z"
 ---
