@@ -13,7 +13,7 @@ keywords:
   - rpc
   - primitives
 downloads:
-  monthly: 187
+  monthly: 186
 published: "2025-12-23T02:31:34.923Z"
 updated: "2026-05-26T14:46:47.544Z"
 ---
