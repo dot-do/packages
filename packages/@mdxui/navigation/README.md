@@ -11,7 +11,7 @@ keywords:
   - terminal
   - cli
 downloads:
-  monthly: 48
+  monthly: 49
 published: "2026-01-24T14:37:58.999Z"
 updated: "2026-01-24T14:37:59.252Z"
 ---

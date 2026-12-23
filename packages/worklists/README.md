@@ -6,7 +6,7 @@ license: MIT
 repository: "https://github.com/dot-org-ai/primitives.org.ai"
 homepage: "https://github.com/dot-org-ai/primitives.org.ai#readme"
 downloads:
-  monthly: 0
+  monthly: 307
 published: "2026-12-21T19:59:02.444Z"
 updated: "2026-12-21T20:00:18.418Z"
 ---

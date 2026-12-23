@@ -13,7 +13,7 @@ keywords:
   - key-management
   - ekm
 downloads:
-  monthly: 53
+  monthly: 52
 published: "2026-01-25T11:31:06.301Z"
 updated: "2026-01-25T11:31:06.724Z"
 ---
