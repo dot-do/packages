@@ -12,7 +12,7 @@ keywords:
   - gitlab
   - repoProviders
 downloads:
-  monthly: 71
+  monthly: 72
 published: "2021-11-07T08:56:28.535Z"
 updated: "2021-11-07T09:05:25.120Z"
 ---
