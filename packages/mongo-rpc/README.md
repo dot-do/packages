@@ -13,7 +13,7 @@ keywords:
   - cache
   - db
 downloads:
-  monthly: 31
+  monthly: 32
 published: "2023-10-07T09:22:57.486Z"
 updated: "2023-10-07T09:22:57.740Z"
 ---

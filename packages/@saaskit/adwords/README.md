@@ -12,7 +12,7 @@ keywords:
   - adwords
   - analytics
 downloads:
-  monthly: 87
+  monthly: 86
 published: "2021-11-05T07:07:51.896Z"
 updated: "2021-11-07T09:05:00.519Z"
 ---

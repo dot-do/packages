@@ -15,7 +15,7 @@ keywords:
   - cloudflare
   - workers
 downloads:
-  monthly: 369
+  monthly: 375
 published: "2026-01-22T15:59:47.342Z"
 updated: "2026-01-25T13:47:45.985Z"
 ---
